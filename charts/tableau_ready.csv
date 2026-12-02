@@ -1,0 +1,289 @@
+year,month,region,category,sales,profit,orders
+2024,1,Central,Furniture,10680.869999999999,1074.72,8
+2024,1,Central,Office Supplies,3718.63,540.4,17
+2024,1,Central,Technology,11010.210000000001,2112.27,9
+2024,1,East,Furniture,18924.71,1152.1799999999998,18
+2024,1,East,Office Supplies,5686.15,952.67,24
+2024,1,East,Technology,17834.23,3725.0,12
+2024,1,South,Furniture,9522.51,833.26,10
+2024,1,South,Office Supplies,3466.08,531.0,17
+2024,1,South,Technology,21322.38,4545.43,14
+2024,1,West,Furniture,9931.61,530.51,10
+2024,1,West,Office Supplies,5078.42,708.9200000000001,26
+2024,1,West,Technology,20015.06,4201.72,14
+2024,2,Central,Furniture,2274.7799999999997,265.62,3
+2024,2,Central,Office Supplies,1821.98,240.98000000000002,9
+2024,2,Central,Technology,10429.67,2154.5299999999997,9
+2024,2,East,Furniture,13468.37,1285.95,12
+2024,2,East,Office Supplies,7244.27,1118.46,32
+2024,2,East,Technology,12633.94,2630.99,8
+2024,2,South,Furniture,8096.33,905.41,10
+2024,2,South,Office Supplies,1544.82,255.97,9
+2024,2,South,Technology,20042.55,4216.69,13
+2024,2,West,Furniture,18864.84,1654.53,15
+2024,2,West,Office Supplies,4512.29,714.17,17
+2024,2,West,Technology,21381.52,3710.22,16
+2024,3,Central,Furniture,9615.4,500.93000000000006,9
+2024,3,Central,Office Supplies,6206.67,943.6899999999999,23
+2024,3,Central,Technology,11897.980000000001,2262.99,12
+2024,3,East,Furniture,20759.81,2060.75,17
+2024,3,East,Office Supplies,5471.8,932.87,24
+2024,3,East,Technology,13941.5,2727.24,13
+2024,3,South,Furniture,15412.87,1222.45,18
+2024,3,South,Office Supplies,5652.07,885.79,28
+2024,3,South,Technology,17795.97,3347.62,19
+2024,3,West,Furniture,6042.04,482.21999999999997,7
+2024,3,West,Office Supplies,7740.04,1171.05,33
+2024,3,West,Technology,26200.07,5464.37,29
+2024,4,Central,Furniture,13524.78,929.88,12
+2024,4,Central,Office Supplies,5231.13,795.38,23
+2024,4,Central,Technology,8506.34,1751.12,7
+2024,4,East,Furniture,12275.0,604.16,15
+2024,4,East,Office Supplies,4702.62,679.52,21
+2024,4,East,Technology,14813.54,2571.7200000000003,10
+2024,4,South,Furniture,8806.9,811.47,8
+2024,4,South,Office Supplies,4369.5,699.0699999999999,18
+2024,4,South,Technology,26743.0,5521.8,18
+2024,4,West,Furniture,10812.17,1096.19,10
+2024,4,West,Office Supplies,3689.2599999999998,582.86,17
+2024,4,West,Technology,12521.93,2716.0699999999997,10
+2024,5,Central,Furniture,11842.17,830.56,10
+2024,5,Central,Office Supplies,4138.27,678.9200000000001,16
+2024,5,Central,Technology,22568.94,4579.87,18
+2024,5,East,Furniture,9541.83,504.52,10
+2024,5,East,Office Supplies,6635.67,1001.99,23
+2024,5,East,Technology,27656.5,5661.22,22
+2024,5,South,Furniture,7389.4400000000005,746.81,5
+2024,5,South,Office Supplies,4522.0199999999995,618.14,19
+2024,5,South,Technology,7211.98,1170.02,9
+2024,5,West,Furniture,9107.43,661.57,13
+2024,5,West,Office Supplies,4998.0599999999995,685.1,25
+2024,5,West,Technology,18515.97,3600.79,18
+2024,6,Central,Furniture,13232.53,732.26,12
+2024,6,Central,Office Supplies,4979.01,735.59,20
+2024,6,Central,Technology,15103.28,2674.68,14
+2024,6,East,Furniture,11027.8,524.12,12
+2024,6,East,Office Supplies,7234.41,1093.72,29
+2024,6,East,Technology,12142.29,2538.98,13
+2024,6,South,Furniture,5724.09,177.60999999999999,8
+2024,6,South,Office Supplies,4026.72,567.36,19
+2024,6,South,Technology,10994.289999999999,2145.49,9
+2024,6,West,Furniture,21345.77,1854.47,19
+2024,6,West,Office Supplies,5230.63,769.58,22
+2024,6,West,Technology,15270.02,2982.19,12
+2024,7,Central,Furniture,11569.49,898.8299999999999,13
+2024,7,Central,Office Supplies,7636.24,1149.52,31
+2024,7,Central,Technology,14867.34,2980.28,11
+2024,7,East,Furniture,28778.52,1777.42,27
+2024,7,East,Office Supplies,5637.49,828.66,27
+2024,7,East,Technology,19270.89,3860.02,14
+2024,7,South,Furniture,6885.7300000000005,676.0500000000001,7
+2024,7,South,Office Supplies,4200.78,445.98,19
+2024,7,South,Technology,18141.44,3497.27,15
+2024,7,West,Furniture,5454.46,395.06,9
+2024,7,West,Office Supplies,5661.39,904.62,21
+2024,7,West,Technology,19042.12,3843.7200000000003,17
+2024,8,Central,Furniture,12758.41,732.22,15
+2024,8,Central,Office Supplies,6186.28,910.4300000000001,23
+2024,8,Central,Technology,13873.699999999999,3025.42,13
+2024,8,East,Furniture,7470.7,22.369999999999997,9
+2024,8,East,Office Supplies,7228.11,1061.37,29
+2024,8,East,Technology,21618.73,4024.54,20
+2024,8,South,Furniture,10635.96,805.01,12
+2024,8,South,Office Supplies,5064.22,763.45,24
+2024,8,South,Technology,17097.69,3080.2,12
+2024,8,West,Furniture,15887.76,1006.23,16
+2024,8,West,Office Supplies,6717.96,1140.84,33
+2024,8,West,Technology,7306.82,1103.05,7
+2024,9,Central,Furniture,18448.23,1531.22,14
+2024,9,Central,Office Supplies,4747.21,669.79,26
+2024,9,Central,Technology,21355.09,4416.16,18
+2024,9,East,Furniture,13044.56,1302.11,12
+2024,9,East,Office Supplies,6637.36,938.7,31
+2024,9,East,Technology,33868.07,6917.98,27
+2024,9,South,Furniture,11136.63,616.43,14
+2024,9,South,Office Supplies,3698.33,577.62,18
+2024,9,South,Technology,21602.9,4342.77,16
+2024,9,West,Furniture,14449.13,1086.97,15
+2024,9,West,Office Supplies,6763.13,1033.72,32
+2024,9,West,Technology,17313.41,3803.09,17
+2024,10,Central,Furniture,8731.34,780.91,10
+2024,10,Central,Office Supplies,6177.16,865.18,33
+2024,10,Central,Technology,20242.86,3863.17,17
+2024,10,East,Furniture,19753.420000000002,960.16,22
+2024,10,East,Office Supplies,12107.6,1737.62,51
+2024,10,East,Technology,31867.03,6616.45,28
+2024,10,South,Furniture,13164.73,1336.33,13
+2024,10,South,Office Supplies,3942.11,573.42,20
+2024,10,South,Technology,21666.329999999998,4749.63,17
+2024,10,West,Furniture,23589.41,1411.13,23
+2024,10,West,Office Supplies,9276.24,1420.93,40
+2024,10,West,Technology,33961.59,7069.28,26
+2024,11,Central,Furniture,24739.39,767.92,28
+2024,11,Central,Office Supplies,7164.73,1054.52,31
+2024,11,Central,Technology,14993.099999999999,2761.28,14
+2024,11,East,Furniture,20134.22,1473.32,22
+2024,11,East,Office Supplies,9304.460000000001,1286.14,43
+2024,11,East,Technology,35080.840000000004,7094.150000000001,27
+2024,11,South,Furniture,15582.27,1338.5,14
+2024,11,South,Office Supplies,6550.75,938.31,32
+2024,11,South,Technology,19460.09,4276.93,19
+2024,11,West,Furniture,18926.989999999998,1228.32,23
+2024,11,West,Office Supplies,6752.25,989.88,39
+2024,11,West,Technology,56207.92,11485.960000000001,35
+2024,12,Central,Furniture,14528.26,700.4599999999999,16
+2024,12,Central,Office Supplies,3222.29,486.66,17
+2024,12,Central,Technology,26141.22,5199.719999999999,20
+2024,12,East,Furniture,24871.69,1853.8899999999999,26
+2024,12,East,Office Supplies,7905.79,1190.2,44
+2024,12,East,Technology,30964.260000000002,6230.58,23
+2024,12,South,Furniture,23093.21,1415.7,23
+2024,12,South,Office Supplies,9671.73,1527.71,37
+2024,12,South,Technology,39549.15,8438.4,29
+2024,12,West,Furniture,24988.03,2200.86,22
+2024,12,West,Office Supplies,8822.84,1131.78,43
+2024,12,West,Technology,37569.37,7262.87,30
+2025,1,Central,Furniture,11166.7,933.65,14
+2025,1,Central,Office Supplies,5934.99,907.75,24
+2025,1,Central,Technology,14073.86,2710.29,13
+2025,1,East,Furniture,10959.26,535.51,13
+2025,1,East,Office Supplies,6816.92,1115.27,29
+2025,1,East,Technology,28548.38,6167.65,26
+2025,1,South,Furniture,9128.470000000001,908.9300000000001,7
+2025,1,South,Office Supplies,4254.34,682.4300000000001,15
+2025,1,South,Technology,11343.4,2258.2200000000003,11
+2025,1,West,Furniture,16888.58,1553.43,19
+2025,1,West,Office Supplies,7316.12,1018.85,33
+2025,1,West,Technology,20084.57,3816.65,19
+2025,2,Central,Furniture,5450.8099999999995,457.55,5
+2025,2,Central,Office Supplies,6451.59,938.98,24
+2025,2,Central,Technology,6669.08,1396.08,6
+2025,2,East,Furniture,13583.41,568.85,16
+2025,2,East,Office Supplies,7329.65,1058.89,31
+2025,2,East,Technology,17005.18,3257.91,14
+2025,2,South,Furniture,11421.23,617.07,10
+2025,2,South,Office Supplies,4805.55,799.68,22
+2025,2,South,Technology,11469.18,1887.52,10
+2025,2,West,Furniture,7763.02,569.31,10
+2025,2,West,Office Supplies,8165.52,1303.06,36
+2025,2,West,Technology,15781.56,3446.19,13
+2025,3,Central,Furniture,12552.33,962.9399999999999,15
+2025,3,Central,Office Supplies,4950.09,821.03,21
+2025,3,Central,Technology,20060.260000000002,4104.0,14
+2025,3,East,Furniture,13910.539999999999,1080.73,18
+2025,3,East,Office Supplies,6626.49,856.26,34
+2025,3,East,Technology,16694.5,3297.8,17
+2025,3,South,Furniture,13039.32,1139.29,12
+2025,3,South,Office Supplies,3235.6,444.06,18
+2025,3,South,Technology,13344.43,2736.48,14
+2025,3,West,Furniture,11137.720000000001,1134.2,12
+2025,3,West,Office Supplies,10120.43,1561.85,39
+2025,3,West,Technology,24329.48,4527.26,23
+2025,4,Central,Furniture,4798.7,245.6,7
+2025,4,Central,Office Supplies,2356.58,343.14,11
+2025,4,Central,Technology,20689.95,4281.63,20
+2025,4,East,Furniture,8003.53,475.56000000000006,10
+2025,4,East,Office Supplies,5958.849999999999,828.01,24
+2025,4,East,Technology,21982.9,3982.07,18
+2025,4,South,Furniture,5672.38,277.6,5
+2025,4,South,Office Supplies,3512.96,518.29,15
+2025,4,South,Technology,10500.51,1790.44,11
+2025,4,West,Furniture,14059.19,1070.79,14
+2025,4,West,Office Supplies,8972.19,1397.75,43
+2025,4,West,Technology,33143.01,6953.65,26
+2025,5,Central,Furniture,7913.49,124.34000000000003,7
+2025,5,Central,Office Supplies,6362.89,977.55,31
+2025,5,Central,Technology,19264.41,4041.51,18
+2025,5,East,Furniture,17270.09,1467.25,17
+2025,5,East,Office Supplies,4360.94,634.92,21
+2025,5,East,Technology,13665.73,2637.47,15
+2025,5,South,Furniture,14428.96,1130.77,10
+2025,5,South,Office Supplies,4274.96,547.27,22
+2025,5,South,Technology,11853.99,2688.92,10
+2025,5,West,Furniture,21801.43,1491.84,21
+2025,5,West,Office Supplies,9379.56,1312.15,43
+2025,5,West,Technology,29042.45,5254.25,26
+2025,6,Central,Furniture,13505.02,1556.35,12
+2025,6,Central,Office Supplies,4794.21,722.3199999999999,23
+2025,6,Central,Technology,24837.95,5126.03,19
+2025,6,East,Furniture,26891.22,2063.33,25
+2025,6,East,Office Supplies,4717.91,686.81,29
+2025,6,East,Technology,25544.9,5125.71,18
+2025,6,South,Furniture,14092.84,886.83,11
+2025,6,South,Office Supplies,4131.49,685.63,17
+2025,6,South,Technology,12621.7,2389.49,9
+2025,6,West,Furniture,20880.79,1532.28,22
+2025,6,West,Office Supplies,8463.63,1194.46,43
+2025,6,West,Technology,33856.74,6716.2,28
+2025,7,Central,Furniture,15269.43,757.58,15
+2025,7,Central,Office Supplies,6813.14,1074.96,30
+2025,7,Central,Technology,13657.12,2668.94,13
+2025,7,East,Furniture,20226.06,1283.5800000000002,19
+2025,7,East,Office Supplies,6364.79,986.28,33
+2025,7,East,Technology,22950.38,4394.17,21
+2025,7,South,Furniture,7910.22,602.17,10
+2025,7,South,Office Supplies,3815.88,622.3,16
+2025,7,South,Technology,3230.93,690.94,5
+2025,7,West,Furniture,21209.61,1690.28,21
+2025,7,West,Office Supplies,8790.37,1384.3899999999999,43
+2025,7,West,Technology,27156.55,5585.2,24
+2025,8,Central,Furniture,9670.3,953.74,10
+2025,8,Central,Office Supplies,5165.86,588.34,31
+2025,8,Central,Technology,20701.65,4397.41,17
+2025,8,East,Furniture,19856.15,1284.83,21
+2025,8,East,Office Supplies,5539.2,761.23,24
+2025,8,East,Technology,8251.59,1751.3,9
+2025,8,South,Furniture,6257.35,470.62,6
+2025,8,South,Office Supplies,5520.3,800.23,24
+2025,8,South,Technology,28145.37,5500.14,21
+2025,8,West,Furniture,13056.19,974.13,15
+2025,8,West,Office Supplies,9583.42,1516.9,42
+2025,8,West,Technology,36985.68,7840.33,28
+2025,9,Central,Furniture,9521.07,749.0699999999999,9
+2025,9,Central,Office Supplies,6428.93,977.02,25
+2025,9,Central,Technology,15178.13,3308.92,14
+2025,9,East,Furniture,25674.23,2161.61,23
+2025,9,East,Office Supplies,10423.61,1472.33,41
+2025,9,East,Technology,29414.15,5824.16,22
+2025,9,South,Furniture,11290.38,843.2,13
+2025,9,South,Office Supplies,4146.32,645.82,19
+2025,9,South,Technology,8806.16,1911.35,8
+2025,9,West,Furniture,14697.400000000001,1459.79,13
+2025,9,West,Office Supplies,11907.65,1857.09,47
+2025,9,West,Technology,28501.760000000002,5895.08,22
+2025,10,Central,Furniture,29585.75,2524.86,26
+2025,10,Central,Office Supplies,5522.63,784.81,29
+2025,10,Central,Technology,40568.25,7773.84,36
+2025,10,East,Furniture,24858.879999999997,1705.46,25
+2025,10,East,Office Supplies,9021.24,1376.38,41
+2025,10,East,Technology,32831.76,5637.34,31
+2025,10,South,Furniture,11737.25,995.14,12
+2025,10,South,Office Supplies,4573.1,592.34,20
+2025,10,South,Technology,20098.6,3641.04,17
+2025,10,West,Furniture,35180.46,2128.53,35
+2025,10,West,Office Supplies,8980.42,1248.51,46
+2025,10,West,Technology,29582.7,5121.61,34
+2025,11,Central,Furniture,9146.58,770.88,13
+2025,11,Central,Office Supplies,6962.43,999.42,29
+2025,11,Central,Technology,37780.65,7682.5,27
+2025,11,East,Furniture,25948.11,1822.8899999999999,25
+2025,11,East,Office Supplies,10575.58,1670.72,45
+2025,11,East,Technology,44233.840000000004,8400.57,42
+2025,11,South,Furniture,13206.789999999999,1278.73,15
+2025,11,South,Office Supplies,5522.26,736.59,28
+2025,11,South,Technology,19656.6,4213.66,18
+2025,11,West,Furniture,36476.159999999996,3182.95,39
+2025,11,West,Office Supplies,15620.869999999999,2357.21,76
+2025,11,West,Technology,56099.03,11381.35,45
+2025,12,Central,Furniture,23250.69,1877.56,24
+2025,12,Central,Office Supplies,9202.26,1372.07,42
+2025,12,Central,Technology,24871.3,4583.1,20
+2025,12,East,Furniture,18890.91,888.4300000000001,25
+2025,12,East,Office Supplies,13713.91,2143.14,57
+2025,12,East,Technology,40714.85,8299.79,33
+2025,12,South,Furniture,14421.98,1046.07,13
+2025,12,South,Office Supplies,5771.34,910.74,26
+2025,12,South,Technology,23987.670000000002,4778.86,26
+2025,12,West,Furniture,29467.84,2129.21,29
+2025,12,West,Office Supplies,16469.38,2619.04,70
+2025,12,West,Technology,46678.07,9770.68,38
